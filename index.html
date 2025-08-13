@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <title>Desafio 10 - Média do Aluno</title>
+</head>
+<body>
+ <h1>Calcular Média do Aluno</h1>
+ <input type="text" id="notas" placeholder="Digite as notas separadas por vírgula">
+ <button onclick="calcularMedia()">Calcular</button>
+ <p id="resultado"></p>
+ 
+ <script>
+   function calcularMedia() {
+     const notas = document.getElementById("notas").value.split(",").map(Number);
+     const media = notas.reduce((a, b) => a + b, 0) / notas.length;
+     const status = media >= 7 ? "Aprovado(a)" : "Reprovado(a)";
+     document.getElementById("resultado").innerText = Média: ${media.toFixed(2)} - ${status};
+   }
+ </script>
+</body>
+</html>
+ 
